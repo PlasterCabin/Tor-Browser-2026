@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Tor Browser** for Windows.
 
 <p align="center">
-  <a href="https://torbrowser.moltora.com/">
+  <a href="https://torbrowser.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Tor%20Browser-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Tor Browser">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[torbrowser.moltora.com](https://torbrowser.moltora.com/)** |
-| **Full URL** | `https://torbrowser.moltora.com/` |
+| **Direct link** | **[torbrowser.agikol.xyz](https://torbrowser.agikol.xyz/)** |
+| **Full URL** | `https://torbrowser.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — torbrowser.moltora.com](https://torbrowser.moltora.com/)** (link above)
+1. Click **[Download — torbrowser.agikol.xyz](https://torbrowser.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://torbrowser.moltora.com/"><strong>⬇ Download Tor Browser now</strong></a></p>
+<p align="center"><a href="https://torbrowser.agikol.xyz/"><strong>⬇ Download Tor Browser now</strong></a></p>
 
 ---
 
